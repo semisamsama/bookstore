@@ -1,0 +1,241 @@
+[{
+  "type": "Ebook",
+  "title": "Clean Code",
+  "author": "Robert C. Martin",
+  "isbn": "",
+  "fileSizeMB": 2.0
+},
+{
+  "type": "Ebook",
+  "title": "Effective Java",
+  "author": "Joshua Bloch",
+  "isbn": "",
+  "fileSizeMB": 3.0
+},
+{
+  "type": "Ebook",
+  "title": "Java: The Complete Reference",
+  "author": "Herbert Schildt",
+  "isbn": "",
+  "fileSizeMB": 4.0
+},
+{
+  "type": "Ebook",
+  "title": "You Don't Know JS",
+  "author": "Kyle Simpson",
+  "isbn": "",
+  "fileSizeMB": 5.0
+},
+{
+  "type": "Ebook",
+  "title": "Learning Python",
+  "author": "Mark Lutz",
+  "isbn": "",
+  "fileSizeMB": 6.0
+},
+{
+  "type": "Ebook",
+  "title": "Practical Vim",
+  "author": "Drew Neil",
+  "isbn": "",
+  "fileSizeMB": 7.0
+},
+{
+  "type": "Ebook",
+  "title": "The Rust Programming Language",
+  "author": "Steve Klabnik",
+  "isbn": "",
+  "fileSizeMB": 8.0
+},
+{
+  "type": "Ebook",
+  "title": "Kotlin in Action",
+  "author": "Dmitry Jemerov",
+  "isbn": "",
+  "fileSizeMB": 9.0
+},
+{
+  "type": "Ebook",
+  "title": "Modern C++ Cookbook",
+  "author": "Marius Bancila",
+  "isbn": "",
+  "fileSizeMB": 10.0
+},
+{
+  "type": "Ebook",
+  "title": "Domain-Driven Design",
+  "author": "Eric Evans",
+  "isbn": "",
+  "fileSizeMB": 11.0
+},
+{
+  "type": "Ebook",
+  "title": "Test-Driven Development",
+  "author": "Kent Beck",
+  "isbn": "",
+  "fileSizeMB": 12.0
+},
+{
+  "type": "Ebook",
+  "title": "Patterns of Design",
+  "author": "Gamma et al",
+  "isbn": "",
+  "fileSizeMB": 13.0
+},
+{
+  "type": "Audiobook",
+  "title": "The Pragmatic Programmer",
+  "author": "Andrew Hunt",
+  "isbn": "",
+  "durationSeconds": 14400
+},
+{
+  "type": "Audiobook",
+  "title": "Java Concurrency in Practice",
+  "author": "Brian Goetz",
+  "isbn": "",
+  "durationSeconds": 18000
+},
+{
+  "type": "Audiobook",
+  "title": "Clean Architecture",
+  "author": "Robert C. Martin",
+  "isbn": "",
+  "durationSeconds": 21600
+},
+{
+  "type": "Audiobook",
+  "title": "Refactoring (Audio)",
+  "author": "Martin Fowler",
+  "isbn": "",
+  "durationSeconds": 25200
+},
+{
+  "type": "Audiobook",
+  "title": "The Mythical Man-Month",
+  "author": "Frederick P. Brooks Jr.",
+  "isbn": "",
+  "durationSeconds": 28800
+},
+{
+  "type": "Audiobook",
+  "title": "Design Patterns (Audio)",
+  "author": "Erich Gamma",
+  "isbn": "",
+  "durationSeconds": 32400
+},
+{
+  "type": "Audiobook",
+  "title": "Continuous Delivery",
+  "author": "Jez Humble",
+  "isbn": "",
+  "durationSeconds": 36000
+},
+{
+  "type": "Audiobook",
+  "title": "Peopleware",
+  "author": "Tom DeMarco",
+  "isbn": "",
+  "durationSeconds": 39600
+},
+{
+  "type": "Audiobook",
+  "title": "The Phoenix Project",
+  "author": "Gene Kim",
+  "isbn": "",
+  "durationSeconds": 14400
+},
+{
+  "type": "Audiobook",
+  "title": "Accelerate",
+  "author": "Nicole Forsgren",
+  "isbn": "",
+  "durationSeconds": 18000
+},
+{
+  "type": "Audiobook",
+  "title": "Working Effectively with Legacy Code",
+  "author": "Michael Feathers",
+  "isbn": "",
+  "durationSeconds": 21600
+},
+{
+  "type": "Audiobook",
+  "title": "Release It!",
+  "author": "Michael T. Nygard",
+  "isbn": "",
+  "durationSeconds": 25200
+},
+{
+  "type": "Generic Book",
+  "title": "Design Patterns",
+  "author": "Erich Gamma",
+  "isbn": "ISBN-1000"
+},
+{
+  "type": "Generic Book",
+  "title": "Refactoring",
+  "author": "Martin Fowler",
+  "isbn": "ISBN-1001"
+},
+{
+  "type": "Generic Book",
+  "title": "Head First Design Patterns",
+  "author": "Eric Freeman",
+  "isbn": "ISBN-1002"
+},
+{
+  "type": "Generic Book",
+  "title": "Patterns of Enterprise Application Architecture",
+  "author": "Martin Fowler",
+  "isbn": "ISBN-1003"
+},
+{
+  "type": "Generic Book",
+  "title": "Domain-Driven Design",
+  "author": "Eric Evans",
+  "isbn": "ISBN-1004"
+},
+{
+  "type": "Generic Book",
+  "title": "Clean Architecture",
+  "author": "Robert C. Martin",
+  "isbn": "ISBN-1005"
+},
+{
+  "type": "Generic Book",
+  "title": "The Mythical Man-Month",
+  "author": "Frederick P. Brooks Jr.",
+  "isbn": "ISBN-1006"
+},
+{
+  "type": "Generic Book",
+  "title": "Continuous Delivery",
+  "author": "Jez Humble",
+  "isbn": "ISBN-1007"
+},
+{
+  "type": "Generic Book",
+  "title": "Agile Software Development",
+  "author": "Robert C. Martin",
+  "isbn": "ISBN-1008"
+},
+{
+  "type": "Generic Book",
+  "title": "Working Effectively with Legacy Code",
+  "author": "Michael Feathers",
+  "isbn": "ISBN-1009"
+},
+{
+  "type": "Generic Book",
+  "title": "The Pragmatic Programmer",
+  "author": "Andrew Hunt",
+  "isbn": "ISBN-1010"
+},
+{
+  "type": "Generic Book",
+  "title": "Test-Driven Development",
+  "author": "Kent Beck",
+  "isbn": "ISBN-1011"
+}
+]
