@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bookstore - Web UI</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bookstore Web UI</h1>
+    <p>Browse seeded inventory, search and paginate. Keys: 1-8 select item, 0 = back, 9 = next page.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label>Category:
+        <select id="categorySelect">
+          <option value="All">All</option>
+          <option value="Ebook">Ebook</option>
+          <option value="Audiobook">Audiobook</option>
+          <option value="Generic Book">Generic Book</option>
+        </select>
+      </label>
+
+      <label>Search Type:
+        <select id="searchType">
+          <option value="title_exact">Title (exact)</option>
+          <option value="title_contains">Title (contains)</option>
+          <option value="author_contains">Author (contains)</option>
+          <option value="isbn_exact">ISBN (exact)</option>
+        </select>
+      </label>
+
+      <input id="searchInput" placeholder="Enter search text" />
+      <button id="searchBtn">Search</button>
+      <button id="clearBtn">Clear</button>
+    </section>
+
+    <section class="list-area">
+      <div id="pageInfo"></div>
+      <ul id="itemsList" class="items"></ul>
+
+      <div class="keypad">
+        <div class="num-row">
+          <button class="num">1</button>
+          <button class="num">2</button>
+          <button class="num">3</button>
+          <button class="num">4</button>
+        </div>
+        <div class="num-row">
+          <button class="num">5</button>
+          <button class="num">6</button>
+          <button class="num">7</button>
+          <button class="num">8</button>
+        </div>
+        <div class="num-row">
+          <button class="num special">0</button>
+          <button class="num special">9</button>
+        </div>
+      </div>
+
+      <div id="detail" class="detail hidden"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Static demo — suitable for GitHub Pages.</small>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

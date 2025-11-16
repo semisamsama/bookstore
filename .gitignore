@@ -1,0 +1,10 @@
+*.class
+*.log
+*.tmp
+out/
+target/
+.idea/
+.vscode/
+.DS_Store
+node_modules/
+webapp/inventory.json
